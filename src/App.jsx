@@ -15,6 +15,7 @@ import {
 import Icon from './components/Icon'
 import HomePage from './components/HomePage'
 import PlannedPage from './components/PlannedPage'
+import RosterPage from './components/RosterPage'
 import ShiftPage from './components/ShiftPage'
 import './App.css'
 
@@ -22,7 +23,7 @@ const STORAGE_KEY = 'shifthub-portfolio-demo-v1'
 
 const navigation = [
   { id: 'shift', label: 'Schicht', icon: 'check' },
-  { id: 'roster', label: 'Dienstplan', icon: 'calendar', planned: true },
+  { id: 'roster', label: 'Dienstplan', icon: 'calendar' },
   { id: 'home', label: 'Home', icon: 'home' },
   { id: 'training', label: 'Training', icon: 'training', planned: true },
   { id: 'more', label: 'Mehr', icon: 'more' },
@@ -222,7 +223,8 @@ function App() {
               onOpenCompleted={openCompletedShift}
             />
           )}
-          {['roster', 'training', 'more'].includes(activePage) && (
+          {activePage === 'roster' && <RosterPage />}
+          {['training', 'more'].includes(activePage) && (
             <PlannedPage page={activePage} onShowHome={() => setActivePage('home')} />
           )}
           <footer className="content-footer">

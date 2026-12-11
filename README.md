@@ -15,6 +15,7 @@ See [TASKS.md](./TASKS.md) for the persistent milestone list and session workflo
 - German mobile-first interface with desktop navigation.
 - Home dashboard with fictional team updates, training reminder, scheduled demo team, checklist progress, and fictional KPI readings.
 - Date and shift selection for Frühschicht, Mittelschicht, and Spätschicht.
+- Monthly duty roster with a personal calendar, fictional team coverage, previous/next month controls, and a selected-day view. The roster is generated locally and read-only.
 - Expandable checklist details and optional notes.
 - Manual demo input for R2P and EOPE. The configurable demo targets are 90 and 120 seconds; lower values are shown as on target.
 - Required-field validation before shift completion: all checklist items and both KPI values must be present and valid.
@@ -34,7 +35,7 @@ The current feature set uses browser storage so visitors can try the workflows w
 
 ## Responsive layout
 
-The dashboard and checklist fit phone, tablet, and desktop screens. Dashboard cards stack on narrow screens, the sidebar changes to a fixed bottom navigation on phones, and long checklist text wraps. Navigation, date and week controls, shift choices, task details, checklist actions, and form fields have touch-sized targets; phone text and inputs stay readable without zooming. Layout and touch flows were checked at 320, 375, 390, 768, and 1440 pixels, plus portrait and landscape sizes.
+The dashboard and checklist were checked at 320, 375, 390, 768, and 1440 pixels, plus portrait and landscape sizes. The roster calendar stacks above the selected-day team view on phones; its full month matrix scrolls horizontally inside its card without making the page scroll sideways. The roster was checked at a 390-pixel viewport. Navigation, date and week controls, shift choices, task details, checklist actions, and form fields have touch-sized targets; phone text and inputs stay readable without zooming.
 
 ## Run locally
 
@@ -61,7 +62,7 @@ npm run preview
 
 ## Planned work
 
-The monthly duty roster, repair and complaint workflows, training records and original learning materials, and remaining dashboard content will be added in later, reviewable milestones. These sections remain labeled as planned until they work.
+Repair and complaint workflows, full training records and original learning materials, editable or shared roster management, and remaining dashboard content are future milestones. The current roster is a read-only fictional preview; it cannot assign, edit, or publish real shifts.
 
 ## Contribution and AI assistance
 
